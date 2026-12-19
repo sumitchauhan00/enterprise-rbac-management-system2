@@ -1,0 +1,150 @@
+{
+  "COMMON": {
+    "SUCCESS": "Success.",
+    "CREATED": "Resource created successfully.",
+    "UPDATED": "Resource updated successfully.",
+    "DELETED": "Resource deleted successfully.",
+    "FETCHED": "Data fetched successfully.",
+    "FETCHED_ALL": "Data fetched successfully.",
+    "NO_CHANGES": "No changes detected.",
+    "HEALTH_CHECK": "Server is running.",
+    "NOT_FOUND": "Not found."
+  },
+
+  "AUTH": {
+    "REGISTER_SUCCESS": "Registration successful.",
+    "LOGIN_SUCCESS": "Logged in successfully.",
+    "LOGOUT_SUCCESS": "Logged out successfully.",
+    "INVALID_CREDENTIALS": "Incorrect email or password.",
+    "TOKEN_REQUIRED": "Authentication token is required.",
+    "INVALID_TOKEN": "Invalid or expired token.",
+    "TOKEN_EXPIRED": "Authentication token has expired.",
+    "ACCESS_DENIED": "Access denied.",
+    "PASSWORD_RESET_SUCCESS": "Password reset successfully.",
+    "PASSWORD_CHANGED": "Password changed successfully.",
+    "INVALID_PHONE_NUMBER": "Invalid phone number.",
+    "INVALID_REFRESH_TOKEN": "Invalid refresh token.",
+    "REFRESH_TOKEN_EXPIRED": "Refresh token has expired.",
+    "TOKEN_REFRESHED": "Access token refreshed successfully."
+  },
+
+  "USER": {
+    "CREATED": "User created successfully.",
+    "UPDATED": "User updated successfully.",
+    "DELETED": "User deleted successfully.",
+    "FOUND": "User fetched successfully.",
+    "FETCHED_ALL": "Users fetched successfully.",
+    "NOT_FOUND": "User not found.",
+    "ALREADY_EXISTS": "User already exists.",
+    "USERNAME_ALREADY_EXISTS": "Username already exists.",
+    "EMAIL_ALREADY_EXISTS": "Email already exists.",
+    "ALREADY_DELETED": "User already deleted.",
+    "ALREADY_ACTIVE": "User is already active.",
+    "ALREADY_INACTIVE": "User is already inactive.",
+    "PROFILE_UPDATED": "Profile updated successfully.",
+    "PROFILE_PICTURE_UPDATED": "Profile picture updated successfully.",
+    "CANNOT_DELETE_SELF": "You cannot delete your own account from the management panel.",
+    "CANNOT_UPDATE_SELF": "You cannot update your own account from the management panel.",
+    "ALREADY_DEACTIVATED": "User is already deactivated.",
+    "CANNOT_DEACTIVATE_SELF": "You cannot deactivate your own account.",
+    "RESTORED": "User restored successfully.",
+    "ACTIVATED": "User activated successfully.",
+    "DEACTIVATED": "User deactivated successfully."
+  },
+
+  "ROLE": {
+    "ASSIGNED": "Role assigned successfully.",
+    "CREATED": "Role created successfully.",
+    "UPDATED": "Role updated successfully.",
+    "DELETED": "Role deleted successfully.",
+    "FOUND": "Role fetched successfully.",
+    "FETCHED_ALL": "Roles fetched successfully.",
+    "NOT_FOUND": "Role not found.",
+    "ALREADY_EXISTS": "Role already exists.",
+    "ALREADY_ASSIGNED": "Role already assigned.",
+    "INVALID": "Invalid role.",
+    "SYSTEM_ROLE_CANNOT_BE_UPDATED": "System role cannot be updated.",
+    "SYSTEM_ROLE_CANNOT_BE_DELETED": "System role cannot be deleted.",
+    "SYSTEM_ROLE_CANNOT_BE_ASSIGNED": "System role cannot be assigned.",
+    "INSUFFICIENT_ROLE_PRIORITY": "You cannot perform this action on a user with equal or higher role priority.",
+    "ROLE_ALREADY_DELETED": "Role already deleted.",
+    "INVALID_PRIORITY": "Invalid priority."
+  },
+
+  "PERMISSION": {
+    "CREATED": "Permission created successfully.",
+    "UPDATED": "Permission updated successfully.",
+    "DELETED": "Permission deleted successfully.",
+    "FOUND": "Permission fetched successfully.",
+    "FETCHED_ALL": "Permissions fetched successfully.",
+    "NOT_FOUND": "Permission not found.",
+    "ALREADY_EXISTS": "Permission already exists.",
+    "ALREADY_ASSIGNED": "Permission already assigned.",
+    "DENIED": "You do not have permission to perform this action.",
+    "INVALID_PERMISSION": "Invalid permission.",
+    "PERMISSION_ALREADY_DELETED": "Permission already deleted.",
+    "SYSTEM_PERMISSION_CANNOT_BE_DELETED": "System permission cannot be deleted.",
+    "SYSTEM_PERMISSION_CANNOT_BE_UPDATED": "System permission cannot be updated."
+  },
+
+  "ROLE_PERMISSION": {
+    "CREATED": "Permission assigned successfully.",
+    "UPDATED": "Role permission updated successfully.",
+    "DELETED": "Permission removed successfully.",
+    "NOT_FOUND": "Role permission not found.",
+    "ALREADY_EXISTS": "Permission already assigned to this role.",
+    "ROLE_PERMISSION_ALREADY_DELETED": "Role permission already deleted."
+  },
+
+  "PRODUCT": {
+    "CREATED": "Product created successfully.",
+    "UPDATED": "Product updated successfully.",
+    "DELETED": "Product deleted successfully.",
+    "FOUND": "Product fetched successfully.",
+    "FETCHED_ALL": "Products fetched successfully.",
+    "NOT_FOUND": "Product not found.",
+    "ALREADY_EXISTS": "Product already exists.",
+    "ALREADY_DELETED": "Product already deleted."
+  },
+
+  "CATEGORY": {
+    "CREATED": "Category created successfully.",
+    "UPDATED": "Category updated successfully.",
+    "DELETED": "Category deleted successfully.",
+    "FETCHED": "Category fetched successfully.",
+    "FETCHED_ALL": "Categories fetched successfully.",
+    "NOT_FOUND": "Category not found.",
+    "ALREADY_EXISTS": "Category already exists.",
+    "ALREADY_DELETED": "Category already deleted.",
+    "INVALID_PARENT_CATEGORY": "Invalid parent category.",
+    "CATEGORY_HAS_CHILDREN": "Category has child categories."
+  },
+
+  "OTP": {
+    "SENT": "OTP sent successfully.",
+    "VERIFIED": "OTP verified successfully.",
+    "INVALID": "Invalid OTP.",
+    "EXPIRED": "OTP has expired.",
+    "ALREADY_VERIFIED": "OTP already verified.",
+    "NOT_FOUND": "OTP not found."
+  },
+
+  "FILE": {
+    "REQUIRED": "Please upload a file.",
+    "INVALID_TYPE": "Invalid file type.",
+    "TOO_LARGE": "File size exceeds the allowed limit.",
+    "UPLOADED": "File uploaded successfully.",
+    "UPLOAD_FAILED": "File upload failed."
+  },
+
+  "VALIDATION": {
+    "FAILED": "Validation failed.",
+    "INVALID_REQUEST": "Invalid request data.",
+    "REQUIRED_FIELDS": "Required fields are missing."
+  },
+
+  "SERVER": {
+    "INTERNAL_ERROR": "Internal server error.",
+    "SOMETHING_WENT_WRONG": "Something went wrong. Please try again later."
+  }
+}

@@ -1,0 +1,16 @@
+console.log("User Routes Loaded");
+import express from "express";
+import { deleteMyOwnAccount, getProfileController } from "../controllers/user.controller.js";
+import { authMiddleware } from "../middlewares/auth.middleware.js";
+import { updateProfileValidation } from "../validations/user.validation.js";
+import { validationMiddleware } from "../middlewares/validation.middleware.js";
+import { updateProfileController } from "../controllers/user.controller.js";
+import { updateProfilePictureController } from "../controllers/user.controller.js";
+import uploadProfilePicture from "../middlewares/upload.middleware.js";
+import authorize from "../middlewares/authorization.middleware.js";
+const router = express.Router();
+router.get("/profile", authMiddleware, authorize("VIEW_USER"), getProfileController);
+router.put("/updateprofile", authMiddleware, authorize("UPDATE_USER"), updateProfileValidation, validationMiddleware, updateProfileController);
+router.delete("/delete-myaccount", authMiddleware, authorize("DELETE_USER"), validationMiddleware, deleteMyOwnAccount);
+router.put("/profile-picture", authMiddleware, authorize("UPDATE_USER"), uploadProfilePicture, updateProfilePictureController);
+export default router;

@@ -1,0 +1,15 @@
+import express from "express";
+import roleController from "../controllers/role.controller.js";
+import { authMiddleware } from "../middlewares/auth.middleware.js";
+import authorize from "../middlewares/authorization.middleware.js";
+import { createRoleValidation } from "../validations/role.validation.js";
+import { updateRoleValidation } from "../validations/role.validation.js";
+import { getRoleByIdValidation } from "../validations/role.validation.js";
+import { deleteRoleValidation } from "../validations/role.validation.js";
+const router = express.Router();
+router.post("/", authMiddleware, authorize("CREATE_ROLE"), createRoleValidation, roleController.create);
+router.get("/", authMiddleware, authorize("VIEW_ROLE"), roleController.getAll);
+router.get("/:id", authMiddleware, authorize("VIEW_ROLE"), getRoleByIdValidation, roleController.getById);
+router.put("/:id", authMiddleware, authorize("UPDATE_ROLE"), updateRoleValidation, roleController.update);
+router.delete("/:id", authMiddleware, authorize("DELETE_ROLE"), deleteRoleValidation, roleController.delete);
+export default router;

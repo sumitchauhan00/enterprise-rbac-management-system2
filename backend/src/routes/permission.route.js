@@ -1,0 +1,15 @@
+import express from "express";
+import permissionController from "../controllers/permission.controller.js";
+import { authMiddleware } from "../middlewares/auth.middleware.js";
+import authorize from "../middlewares/authorization.middleware.js";
+import { createPermissionValidation } from "../validations/permission.validation.js";
+import { getPermissionByIdValidation } from "../validations/permission.validation.js";
+import { updatePermissionValidation } from "../validations/permission.validation.js";
+import { deletePermissionValidation } from "../validations/permission.validation.js";
+const router = express.Router();
+router.post("/", authMiddleware, authorize("CREATE_PERMISSION"), createPermissionValidation, permissionController.create);
+router.get("/", authMiddleware, authorize("VIEW_PERMISSION"), permissionController.getAll);
+router.get("/:id", authMiddleware, authorize("VIEW_PERMISSION"), getPermissionByIdValidation, permissionController.getById);
+router.put("/:id", authMiddleware, authorize("UPDATE_PERMISSION"), updatePermissionValidation, permissionController.update);
+router.delete("/:id", authMiddleware, authorize("DELETE_PERMISSION"), deletePermissionValidation, permissionController.delete);
+export default router;
